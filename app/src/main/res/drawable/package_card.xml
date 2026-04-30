@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!-- bagian biru tua bawah -->
+<item>
+    <shape>
+        <solid android:color="#2E5AE8"/>
+        <corners android:radius="18dp"/>
+    </shape>
+</item>
+
+<item android:bottom="12dp">
+    <shape>
+        <solid android:color="#EEF3FB"/>
+        <corners
+            android:topLeftRadius="18dp"
+            android:topRightRadius="18dp"
+            android:bottomLeftRadius="18dp"
+            android:bottomRightRadius="18dp"/>
+    </shape>
+</item>
+
+</layer-list>
